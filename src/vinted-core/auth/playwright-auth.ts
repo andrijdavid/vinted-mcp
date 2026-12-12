@@ -192,6 +192,7 @@ function getTimezone(country: string): string {
     fr: "Europe/Paris",
     de: "Europe/Berlin",
     uk: "Europe/London",
+    ie: "Europe/Dublin",
     it: "Europe/Rome",
     es: "Europe/Madrid",
     nl: "Europe/Amsterdam",
