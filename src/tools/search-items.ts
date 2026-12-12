@@ -10,7 +10,7 @@ export const searchItemsTool = {
       query: { type: "string", description: "Search keywords" },
       country: {
         type: "string",
-        description: "Country code (fr, de, uk, it, es, nl, pl, pt, be, at, lt, cz, sk, hu, ro, hr, fi, dk, se)",
+        description: "Country code (fr, de, uk, ie, it, es, nl, pl, pt, be, at, lt, cz, sk, hu, ro, hr, fi, dk, se)",
         default: "fr"
       },
       priceMin: { type: "number", description: "Minimum price filter" },

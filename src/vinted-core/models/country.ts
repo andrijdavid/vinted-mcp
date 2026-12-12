@@ -10,6 +10,7 @@ export const VINTED_COUNTRIES: Record<string, VintedCountry> = {
   fr: { code: "fr", domain: "www.vinted.fr", currency: "EUR", language: "fr", name: "France" },
   de: { code: "de", domain: "www.vinted.de", currency: "EUR", language: "de", name: "Germany" },
   uk: { code: "uk", domain: "www.vinted.co.uk", currency: "GBP", language: "en", name: "United Kingdom" },
+  ie: { code: "ie", domain: "www.vinted.ie", currency: "EUR", language: "en", name: "Ireland" },
   it: { code: "it", domain: "www.vinted.it", currency: "EUR", language: "it", name: "Italy" },
   es: { code: "es", domain: "www.vinted.es", currency: "EUR", language: "es", name: "Spain" },
   nl: { code: "nl", domain: "www.vinted.nl", currency: "EUR", language: "nl", name: "Netherlands" },
